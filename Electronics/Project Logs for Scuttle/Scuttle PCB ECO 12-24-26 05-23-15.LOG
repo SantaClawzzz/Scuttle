@@ -1,0 +1,489 @@
+Removed Pin From Net: NetName=NetC813_2 Pin=J800-1
+Removed Pin From Net: NetName=NetC813_2 Pin=J800-2
+Removed Pin From Net: NetName=NetC813_2 Pin=J800-3
+Removed Pin From Net: NetName=NetC813_2 Pin=J800-4
+Removed Pin From Net: NetName=GND Pin=J800-A1
+Removed Pin From Net: NetName=BM83_VBUS Pin=J800-A4
+Removed Pin From Net: NetName=BM_D_P Pin=J800-A6
+Removed Pin From Net: NetName=BM_D_N Pin=J800-A7
+Removed Pin From Net: NetName=BM83_VBUS Pin=J800-A9
+Removed Pin From Net: NetName=GND Pin=J800-A12
+Removed Pin From Net: NetName=GND Pin=J800-B1
+Removed Pin From Net: NetName=BM83_VBUS Pin=J800-B4
+Removed Pin From Net: NetName=BM_D_P Pin=J800-B6
+Removed Pin From Net: NetName=BM_D_N Pin=J800-B7
+Removed Pin From Net: NetName=BM83_VBUS Pin=J800-B9
+Removed Pin From Net: NetName=GND Pin=J800-B12
+Removed Pin From Net: NetName=VBAT Pin=U200-1
+Removed Pin From Net: NetName=+3V3 Pin=U200-5
+Removed Pin From Net: NetName=GND Pin=U200-6
+Removed Pin From Net: NetName=FMC_D12 Pin=U200-7
+Removed Pin From Net: NetName=FMC_D13 Pin=U200-8
+Removed Pin From Net: NetName=FMC_D14 Pin=U200-9
+Removed Pin From Net: NetName=FMC_D15 Pin=U200-10
+Removed Pin From Net: NetName=GND Pin=U200-11
+Removed Pin From Net: NetName=+3V3 Pin=U200-12
+Removed Pin From Net: NetName=GND Pin=U200-13
+Removed Pin From Net: NetName=+3V3 Pin=U200-15
+Removed Pin From Net: NetName=VCORE Pin=U200-16
+Removed Pin From Net: NetName=USART7_RX Pin=U200-18
+Removed Pin From Net: NetName=LCD_G0 Pin=U200-19
+Removed Pin From Net: NetName=LCD_G1 Pin=U200-20
+Removed Pin From Net: NetName=LCD_R0 Pin=U200-21
+Removed Pin From Net: NetName=LCD_R1 Pin=U200-22
+Removed Pin From Net: NetName=NRST Pin=U200-25
+Removed Pin From Net: NetName=GND Pin=U200-26
+Removed Pin From Net: NetName=+3V3 Pin=U200-27
+Removed Pin From Net: NetName=GND Pin=U200-32
+Removed Pin From Net: NetName=GND Pin=U200-33
+Removed Pin From Net: NetName=VDDA Pin=U200-35
+Removed Pin From Net: NetName=GND Pin=U200-40
+Removed Pin From Net: NetName=+3V3 Pin=U200-41
+Removed Pin From Net: NetName=+3V3 Pin=U200-51
+Removed Pin From Net: NetName=GND Pin=U200-52
+Removed Pin From Net: NetName=LCD_B0 Pin=U200-53
+Removed Pin From Net: NetName=FMC_A4 Pin=U200-54
+Removed Pin From Net: NetName=USART7_TX Pin=U200-55
+Removed Pin From Net: NetName=VSET_PWM Pin=U200-56
+Removed Pin From Net: NetName=USART7_RST Pin=U200-57
+Removed Pin From Net: NetName=+3V3 Pin=U200-58
+Removed Pin From Net: NetName=VCORE Pin=U200-59
+Removed Pin From Net: NetName=GND Pin=U200-60
+Removed Pin From Net: NetName=NetC525_1 Pin=U200-61
+Removed Pin From Net: NetName=NetC504_2 Pin=U200-63
+Removed Pin From Net: NetName=GND Pin=U200-64
+Removed Pin From Net: NetName=XSPIM_P1_IO2 Pin=U200-66
+Removed Pin From Net: NetName=XSPIM_P1_IO3 Pin=U200-67
+Removed Pin From Net: NetName=GND Pin=U200-68
+Removed Pin From Net: NetName=NetC504_2 Pin=U200-69
+Removed Pin From Net: NetName=XSPIM_P1_CLK Pin=U200-71
+Removed Pin From Net: NetName=XSPIM_P1_IO0 Pin=U200-73
+Removed Pin From Net: NetName=GND Pin=U200-74
+Removed Pin From Net: NetName=NetC504_2 Pin=U200-75
+Removed Pin From Net: NetName=TSC_BUSY Pin=U200-76
+Removed Pin From Net: NetName=TSC_IRQ Pin=U200-78
+Removed Pin From Net: NetName=XSPIM_P1_IO1 Pin=U200-79
+Removed Pin From Net: NetName=GND Pin=U200-80
+Removed Pin From Net: NetName=NetC504_2 Pin=U200-81
+Removed Pin From Net: NetName=XSPIM_P1_NCS1 Pin=U200-82
+Removed Pin From Net: NetName=NetC525_1 Pin=U200-89
+Removed Pin From Net: NetName=GND Pin=U200-90
+Removed Pin From Net: NetName=VCORE Pin=U200-91
+Removed Pin From Net: NetName=+3V3 Pin=U200-92
+Removed Pin From Net: NetName=NetC514_2 Pin=U200-93
+Removed Pin From Net: NetName=GND Pin=U200-94
+Removed Pin From Net: NetName=FMC_D4 Pin=U200-95
+Removed Pin From Net: NetName=FMC_D2 Pin=U200-96
+Removed Pin From Net: NetName=FMC_D3 Pin=U200-97
+Removed Pin From Net: NetName=GND Pin=U200-98
+Removed Pin From Net: NetName=NetC514_2 Pin=U200-99
+Removed Pin From Net: NetName=FMC_SDCLK Pin=U200-101
+Removed Pin From Net: NetName=FMC_D5 Pin=U200-102
+Removed Pin From Net: NetName=FMC_D0 Pin=U200-103
+Removed Pin From Net: NetName=GND Pin=U200-104
+Removed Pin From Net: NetName=NetC514_2 Pin=U200-105
+Removed Pin From Net: NetName=FMC_D6 Pin=U200-106
+Removed Pin From Net: NetName=FMC_D7 Pin=U200-108
+Removed Pin From Net: NetName=FMC_D1 Pin=U200-109
+Removed Pin From Net: NetName=NetC514_2 Pin=U200-110
+Removed Pin From Net: NetName=FMC_NBL0 Pin=U200-111
+Removed Pin From Net: NetName=+3V3 Pin=U200-116
+Removed Pin From Net: NetName=NetC525_1 Pin=U200-125
+Removed Pin From Net: NetName=GND Pin=U200-126
+Removed Pin From Net: NetName=VCORE Pin=U200-127
+Removed Pin From Net: NetName=+3V3 Pin=U200-128
+Removed Pin From Net: NetName=FMC_SDNWE Pin=U200-135
+Removed Pin From Net: NetName=FMC_SDNRAS Pin=U200-136
+Removed Pin From Net: NetName=FMC_SDNCAS Pin=U200-137
+Removed Pin From Net: NetName=FMC_SDNE0 Pin=U200-138
+Removed Pin From Net: NetName=FMC_SDCKE0 Pin=U200-139
+Removed Pin From Net: NetName=GND Pin=U200-140
+Removed Pin From Net: NetName=+3V3 Pin=U200-141
+Removed Pin From Net: NetName=LCD_R7 Pin=U200-144
+Removed Pin From Net: NetName=LCD_R6 Pin=U200-145
+Removed Pin From Net: NetName=VBUS Pin=U200-146
+Removed Pin From Net: NetName=OTG_D_N Pin=U200-148
+Removed Pin From Net: NetName=OTG_D_P Pin=U200-149
+Removed Pin From Net: NetName=OTG_VBUS Pin=U200-150
+Removed Pin From Net: NetName=BOOT0 Pin=U200-152
+Removed Pin From Net: NetName=+3V3 Pin=U200-157
+Removed Pin From Net: NetName=FMC_A8 Pin=U200-158
+Removed Pin From Net: NetName=FMC_A9 Pin=U200-159
+Removed Pin From Net: NetName=FMC_A10 Pin=U200-160
+Removed Pin From Net: NetName=FMC_A11 Pin=U200-161
+Removed Pin From Net: NetName=NetC525_1 Pin=U200-166
+Removed Pin From Net: NetName=GND Pin=U200-167
+Removed Pin From Net: NetName=VCORE Pin=U200-168
+Removed Pin From Net: NetName=+3V3 Pin=U200-169
+Removed Pin From Net: NetName=FMC_D9 Pin=U200-170
+Removed Pin From Net: NetName=FMC_D10 Pin=U200-171
+Removed Pin From Net: NetName=FMC_D11 Pin=U200-172
+Removed Member From Class: ClassName=U_MCU_Power Member=U200
+Change Component Footprint: Designator=R806 Old Footprint=Resistor_0402_M New Footprint=Resistor_0402_M
+Change Component Designator: OldDesignator=C400 NewDesignator=C300
+Change Component Designator: OldDesignator=C401 NewDesignator=C301
+Change Component Designator: OldDesignator=C402 NewDesignator=C302
+Change Component Designator: OldDesignator=C403 NewDesignator=C303
+Change Component Designator: OldDesignator=C404 NewDesignator=C304
+Change Component Designator: OldDesignator=C405 NewDesignator=C305
+Change Component Designator: OldDesignator=C406 NewDesignator=C306
+Change Component Designator: OldDesignator=C407 NewDesignator=C307
+Change Component Designator: OldDesignator=C500 NewDesignator=C400
+Change Component Designator: OldDesignator=C501 NewDesignator=C401
+Change Component Designator: OldDesignator=C502 NewDesignator=C402
+Change Component Designator: OldDesignator=C503 NewDesignator=C403
+Change Component Designator: OldDesignator=C504 NewDesignator=C404
+Change Component Designator: OldDesignator=C505 NewDesignator=C405
+Change Component Designator: OldDesignator=C506 NewDesignator=C406
+Change Component Designator: OldDesignator=C507 NewDesignator=C407
+Change Component Designator: OldDesignator=C508 NewDesignator=C408
+Change Component Designator: OldDesignator=C509 NewDesignator=C409
+Change Component Designator: OldDesignator=C510 NewDesignator=C410
+Change Component Designator: OldDesignator=C511 NewDesignator=C411
+Change Component Designator: OldDesignator=C512 NewDesignator=C412
+Change Component Designator: OldDesignator=C513 NewDesignator=C413
+Change Component Designator: OldDesignator=C514 NewDesignator=C414
+Change Component Designator: OldDesignator=C515 NewDesignator=C415
+Change Component Designator: OldDesignator=C516 NewDesignator=C416
+Change Component Designator: OldDesignator=C517 NewDesignator=C417
+Change Component Designator: OldDesignator=C518 NewDesignator=C418
+Change Component Designator: OldDesignator=C519 NewDesignator=C419
+Change Component Designator: OldDesignator=C520 NewDesignator=C420
+Change Component Designator: OldDesignator=C521 NewDesignator=C421
+Change Component Designator: OldDesignator=C522 NewDesignator=C422
+Change Component Designator: OldDesignator=C523 NewDesignator=C423
+Change Component Designator: OldDesignator=C524 NewDesignator=C424
+Change Component Designator: OldDesignator=C525 NewDesignator=C425
+Change Component Designator: OldDesignator=C526 NewDesignator=C426
+Change Component Designator: OldDesignator=C527 NewDesignator=C427
+Change Component Designator: OldDesignator=C528 NewDesignator=C428
+Change Component Designator: OldDesignator=C529 NewDesignator=C431
+Change Component Designator: OldDesignator=C530 NewDesignator=C429
+Change Component Designator: OldDesignator=C531 NewDesignator=C430
+Change Component Designator: OldDesignator=C532 NewDesignator=C432
+Change Component Designator: OldDesignator=C533 NewDesignator=C433
+Change Component Designator: OldDesignator=C534 NewDesignator=C434
+Change Component Designator: OldDesignator=C535 NewDesignator=C435
+Change Component Designator: OldDesignator=C536 NewDesignator=C436
+Change Component Designator: OldDesignator=C537 NewDesignator=C437
+Change Component Designator: OldDesignator=C538 NewDesignator=C438
+Change Component Designator: OldDesignator=C600 NewDesignator=C500
+Change Component Designator: OldDesignator=C601 NewDesignator=C501
+Change Component Designator: OldDesignator=C602 NewDesignator=C502
+Change Component Designator: OldDesignator=C603 NewDesignator=C503
+Change Component Designator: OldDesignator=C604 NewDesignator=C504
+Change Component Designator: OldDesignator=C605 NewDesignator=C505
+Change Component Designator: OldDesignator=C606 NewDesignator=C506
+Change Component Designator: OldDesignator=C607 NewDesignator=C507
+Change Component Designator: OldDesignator=C608 NewDesignator=C508
+Change Component Designator: OldDesignator=C609 NewDesignator=C509
+Change Component Designator: OldDesignator=C610 NewDesignator=C510
+Change Component Designator: OldDesignator=C611 NewDesignator=C511
+Change Component Designator: OldDesignator=C612 NewDesignator=C512
+Change Component Designator: OldDesignator=C613 NewDesignator=C513
+Change Component Designator: OldDesignator=C614 NewDesignator=C514
+Change Component Designator: OldDesignator=C615 NewDesignator=C515
+Change Component Designator: OldDesignator=C616 NewDesignator=C516
+Change Component Designator: OldDesignator=C617 NewDesignator=C517
+Change Component Designator: OldDesignator=C618 NewDesignator=C518
+Change Component Designator: OldDesignator=C619 NewDesignator=C519
+Change Component Designator: OldDesignator=C700 NewDesignator=C600
+Change Component Designator: OldDesignator=C701 NewDesignator=C601
+Change Component Designator: OldDesignator=C702 NewDesignator=C602
+Change Component Designator: OldDesignator=C703 NewDesignator=C603
+Change Component Designator: OldDesignator=C704 NewDesignator=C604
+Change Component Designator: OldDesignator=C705 NewDesignator=C605
+Change Component Designator: OldDesignator=C706 NewDesignator=C606
+Change Component Designator: OldDesignator=C707 NewDesignator=C607
+Change Component Designator: OldDesignator=C708 NewDesignator=C608
+Change Component Designator: OldDesignator=C709 NewDesignator=C609
+Change Component Designator: OldDesignator=C710 NewDesignator=C610
+Change Component Designator: OldDesignator=C711 NewDesignator=C611
+Change Component Designator: OldDesignator=D600 NewDesignator=D500
+Change Component Designator: OldDesignator=D601 NewDesignator=D501
+Change Component Designator: OldDesignator=D602 NewDesignator=D502
+Change Component Designator: OldDesignator=D603 NewDesignator=D503
+Change Component Designator: OldDesignator=FB500 NewDesignator=FB400
+Change Component Designator: OldDesignator=J600 NewDesignator=J500
+Change Component Designator: OldDesignator=L500 NewDesignator=L400
+Change Component Designator: OldDesignator=L600 NewDesignator=L500
+Change Component Designator: OldDesignator=L601 NewDesignator=L501
+Change Component Designator: OldDesignator=L700 NewDesignator=L600
+Change Component Designator: OldDesignator=L701 NewDesignator=L601
+Change Component Designator: OldDesignator=P600 NewDesignator=P500
+Change Component Designator: OldDesignator=P602 NewDesignator=P501
+Change Component Designator: OldDesignator=R500 NewDesignator=R400
+Change Component Designator: OldDesignator=R501 NewDesignator=R401
+Change Component Designator: OldDesignator=R502 NewDesignator=R402
+Change Component Designator: OldDesignator=R600 NewDesignator=R500
+Change Component Designator: OldDesignator=R601 NewDesignator=R501
+Change Component Designator: OldDesignator=R602 NewDesignator=R502
+Change Component Designator: OldDesignator=R603 NewDesignator=R503
+Change Component Designator: OldDesignator=R604 NewDesignator=R504
+Change Component Designator: OldDesignator=R605 NewDesignator=R505
+Change Component Designator: OldDesignator=R606 NewDesignator=R506
+Change Component Designator: OldDesignator=R607 NewDesignator=R507
+Change Component Designator: OldDesignator=R608 NewDesignator=R508
+Change Component Designator: OldDesignator=R609 NewDesignator=R509
+Change Component Designator: OldDesignator=R700 NewDesignator=R600
+Change Component Designator: OldDesignator=R701 NewDesignator=R601
+Change Component Designator: OldDesignator=R702 NewDesignator=R602
+Change Component Designator: OldDesignator=R703 NewDesignator=R603
+Change Component Designator: OldDesignator=R704 NewDesignator=R604
+Change Component Designator: OldDesignator=R705 NewDesignator=R605
+Change Component Designator: OldDesignator=S500 NewDesignator=S400
+Change Component Designator: OldDesignator=U400 NewDesignator=U300
+Change Component Designator: OldDesignator=U401 NewDesignator=U301
+Change Component Designator: OldDesignator=U600 NewDesignator=U500
+Change Component Designator: OldDesignator=U601 NewDesignator=U501
+Change Component Designator: OldDesignator=U602 NewDesignator=U502
+Change Component Designator: OldDesignator=U700 NewDesignator=U600
+Change Component Designator: OldDesignator=U701 NewDesignator=U601
+Change Component Designator: OldDesignator=Xtal400 NewDesignator=Xtal300
+Change Managed Component Library Link : Designator=R806 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID= Old ItemGUID=34CA17BD-E55D-4C69-A463-82D747745DED New ItemGUID= Old RevisionGUID=503A0BAD-F168-443D-BCCE-0302AC64EB22 New RevisionGUID=
+Added Component: Designator=J900(FP-USB4085-GF-A-MFG)
+Add component (AddParameter): Name = "Connector Type"; Value = "USB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Material"; Value = "Copper Alloy"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Plating"; Value = "Gold"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating"; Value = "4.25A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Flammability Rating"; Value = "UL94 V-0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Gender"; Value = "Receptacle"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "3.66mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Insulation Color"; Value = "Black"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "GCT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mating Cycles"; Value = "10000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mount"; Value = "TH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Through Hole,Horizontal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Contacts"; Value = "16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Ports"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions"; Value = "16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Orientation"; Value = "Right Angle"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part number"; Value = "USB4800-03-A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = "16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "USB4085"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shielding"; Value = "Shielded"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Standoff Height"; Value = "3.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "USB PD"; Value = "3.2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "USB Standard"; Value = "USB 2.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "20V"; VariantName = "[No Variations]"
+Added Component: Designator=U302(LQFP176)
+Add component (AddParameter): Name = "ADC Resolution"; Value = "12 bit"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "LQFP176"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Core"; Value = "ARM Cortex M7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Data Bus Width"; Value = "32 bit"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Data RAM size"; Value = "620 kB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Export Control Classification Number (ECCN) Code"; Value = "3A991.A.2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "GPIOs"; Value = "118"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Harmonized Tariff Schedule (HTS) Code"; Value = "8542.31.00.30"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Interface"; Value = "CAN, I2C, SPI, USART, USB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Introduction Date"; Value = "2024-03-18"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "Production"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Clock"; Value = "600 MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Memory Format"; Value = "FLASH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Memory Size"; Value = "64kB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of ADC"; Value = "17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = "176"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REACH SVHC"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supply voltage"; Value = "1.7-3.6V"; VariantName = "[No Variations]"
+Added Component: Designator=U400(LQFP176)
+Add component (AddParameter): Name = "ADC Resolution"; Value = "12 bit"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "LQFP176"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Core"; Value = "ARM Cortex M7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Data Bus Width"; Value = "32 bit"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Data RAM size"; Value = "620 kB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Export Control Classification Number (ECCN) Code"; Value = "3A991.A.2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "GPIOs"; Value = "118"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Harmonized Tariff Schedule (HTS) Code"; Value = "8542.31.00.30"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Interface"; Value = "CAN, I2C, SPI, USART, USB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Introduction Date"; Value = "2024-03-18"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "Production"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Clock"; Value = "600 MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Memory Format"; Value = "FLASH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Memory Size"; Value = "64kB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of ADC"; Value = "17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = "176"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REACH SVHC"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supply voltage"; Value = "1.7-3.6V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC813_2 Pin=J900-1
+Added Pin To Net: NetName=NetC813_2 Pin=J900-2
+Added Pin To Net: NetName=NetC813_2 Pin=J900-3
+Added Pin To Net: NetName=NetC813_2 Pin=J900-4
+Added Pin To Net: NetName=GND Pin=J900-A1
+Added Pin To Net: NetName=BM83_VBUS Pin=J900-A4
+Added Pin To Net: NetName=BM_D_P Pin=J900-A6
+Added Pin To Net: NetName=BM_D_N Pin=J900-A7
+Added Pin To Net: NetName=BM83_VBUS Pin=J900-A9
+Added Pin To Net: NetName=GND Pin=J900-A12
+Added Pin To Net: NetName=GND Pin=J900-B1
+Added Pin To Net: NetName=BM83_VBUS Pin=J900-B4
+Added Pin To Net: NetName=BM_D_P Pin=J900-B6
+Added Pin To Net: NetName=BM_D_N Pin=J900-B7
+Added Pin To Net: NetName=BM83_VBUS Pin=J900-B9
+Added Pin To Net: NetName=GND Pin=J900-B12
+Added Pin To Net: NetName=FMC_D12 Pin=U302-7
+Added Pin To Net: NetName=FMC_D13 Pin=U302-8
+Added Pin To Net: NetName=FMC_D14 Pin=U302-9
+Added Pin To Net: NetName=FMC_D15 Pin=U302-10
+Added Pin To Net: NetName=USART7_RX Pin=U302-18
+Added Pin To Net: NetName=LCD_G0 Pin=U302-19
+Added Pin To Net: NetName=LCD_G1 Pin=U302-20
+Added Pin To Net: NetName=LCD_R0 Pin=U302-21
+Added Pin To Net: NetName=LCD_R1 Pin=U302-22
+Added Pin To Net: NetName=LCD_B0 Pin=U302-53
+Added Pin To Net: NetName=FMC_A4 Pin=U302-54
+Added Pin To Net: NetName=USART7_TX Pin=U302-55
+Added Pin To Net: NetName=VSET_PWM Pin=U302-56
+Added Pin To Net: NetName=USART7_RST Pin=U302-57
+Added Pin To Net: NetName=XSPIM_P1_IO2 Pin=U302-66
+Added Pin To Net: NetName=XSPIM_P1_IO3 Pin=U302-67
+Added Pin To Net: NetName=XSPIM_P1_CLK Pin=U302-71
+Added Pin To Net: NetName=XSPIM_P1_IO0 Pin=U302-73
+Added Pin To Net: NetName=TSC_BUSY Pin=U302-76
+Added Pin To Net: NetName=TSC_IRQ Pin=U302-78
+Added Pin To Net: NetName=XSPIM_P1_IO1 Pin=U302-79
+Added Pin To Net: NetName=XSPIM_P1_NCS1 Pin=U302-82
+Added Pin To Net: NetName=FMC_D4 Pin=U302-95
+Added Pin To Net: NetName=FMC_D2 Pin=U302-96
+Added Pin To Net: NetName=FMC_D3 Pin=U302-97
+Added Pin To Net: NetName=FMC_SDCLK Pin=U302-101
+Added Pin To Net: NetName=FMC_D5 Pin=U302-102
+Added Pin To Net: NetName=FMC_D0 Pin=U302-103
+Added Pin To Net: NetName=FMC_D6 Pin=U302-106
+Added Pin To Net: NetName=FMC_D7 Pin=U302-108
+Added Pin To Net: NetName=FMC_D1 Pin=U302-109
+Added Pin To Net: NetName=FMC_NBL0 Pin=U302-111
+Added Pin To Net: NetName=FMC_SDNWE Pin=U302-135
+Added Pin To Net: NetName=FMC_SDNRAS Pin=U302-136
+Added Pin To Net: NetName=FMC_SDNCAS Pin=U302-137
+Added Pin To Net: NetName=FMC_SDNE0 Pin=U302-138
+Added Pin To Net: NetName=FMC_SDCKE0 Pin=U302-139
+Added Pin To Net: NetName=LCD_R7 Pin=U302-144
+Added Pin To Net: NetName=LCD_R6 Pin=U302-145
+Added Pin To Net: NetName=OTG_D_N Pin=U302-148
+Added Pin To Net: NetName=OTG_D_P Pin=U302-149
+Added Pin To Net: NetName=OTG_VBUS Pin=U302-150
+Added Pin To Net: NetName=FMC_A8 Pin=U302-158
+Added Pin To Net: NetName=FMC_A9 Pin=U302-159
+Added Pin To Net: NetName=FMC_A10 Pin=U302-160
+Added Pin To Net: NetName=FMC_A11 Pin=U302-161
+Added Pin To Net: NetName=FMC_D9 Pin=U302-170
+Added Pin To Net: NetName=FMC_D10 Pin=U302-171
+Added Pin To Net: NetName=FMC_D11 Pin=U302-172
+Added Pin To Net: NetName=VBAT Pin=U400-1
+Added Pin To Net: NetName=+3V3 Pin=U400-5
+Added Pin To Net: NetName=GND Pin=U400-6
+Added Pin To Net: NetName=GND Pin=U400-11
+Added Pin To Net: NetName=+3V3 Pin=U400-12
+Added Pin To Net: NetName=GND Pin=U400-13
+Added Pin To Net: NetName=+3V3 Pin=U400-15
+Added Pin To Net: NetName=VCORE Pin=U400-16
+Added Pin To Net: NetName=NRST Pin=U400-25
+Added Pin To Net: NetName=GND Pin=U400-26
+Added Pin To Net: NetName=+3V3 Pin=U400-27
+Added Pin To Net: NetName=GND Pin=U400-32
+Added Pin To Net: NetName=GND Pin=U400-33
+Added Pin To Net: NetName=VDDA Pin=U400-35
+Added Pin To Net: NetName=GND Pin=U400-40
+Added Pin To Net: NetName=+3V3 Pin=U400-41
+Added Pin To Net: NetName=+3V3 Pin=U400-51
+Added Pin To Net: NetName=GND Pin=U400-52
+Added Pin To Net: NetName=+3V3 Pin=U400-58
+Added Pin To Net: NetName=VCORE Pin=U400-59
+Added Pin To Net: NetName=GND Pin=U400-60
+Added Pin To Net: NetName=NetC525_1 Pin=U400-61
+Added Pin To Net: NetName=NetC504_2 Pin=U400-63
+Added Pin To Net: NetName=GND Pin=U400-64
+Added Pin To Net: NetName=GND Pin=U400-68
+Added Pin To Net: NetName=NetC504_2 Pin=U400-69
+Added Pin To Net: NetName=GND Pin=U400-74
+Added Pin To Net: NetName=NetC504_2 Pin=U400-75
+Added Pin To Net: NetName=GND Pin=U400-80
+Added Pin To Net: NetName=NetC504_2 Pin=U400-81
+Added Pin To Net: NetName=NetC525_1 Pin=U400-89
+Added Pin To Net: NetName=GND Pin=U400-90
+Added Pin To Net: NetName=VCORE Pin=U400-91
+Added Pin To Net: NetName=+3V3 Pin=U400-92
+Added Pin To Net: NetName=NetC514_2 Pin=U400-93
+Added Pin To Net: NetName=GND Pin=U400-94
+Added Pin To Net: NetName=GND Pin=U400-98
+Added Pin To Net: NetName=NetC514_2 Pin=U400-99
+Added Pin To Net: NetName=GND Pin=U400-104
+Added Pin To Net: NetName=NetC514_2 Pin=U400-105
+Added Pin To Net: NetName=NetC514_2 Pin=U400-110
+Added Pin To Net: NetName=+3V3 Pin=U400-116
+Added Pin To Net: NetName=NetC525_1 Pin=U400-125
+Added Pin To Net: NetName=GND Pin=U400-126
+Added Pin To Net: NetName=VCORE Pin=U400-127
+Added Pin To Net: NetName=+3V3 Pin=U400-128
+Added Pin To Net: NetName=GND Pin=U400-140
+Added Pin To Net: NetName=+3V3 Pin=U400-141
+Added Pin To Net: NetName=VBUS Pin=U400-146
+Added Pin To Net: NetName=BOOT0 Pin=U400-152
+Added Pin To Net: NetName=+3V3 Pin=U400-157
+Added Pin To Net: NetName=NetC525_1 Pin=U400-166
+Added Pin To Net: NetName=GND Pin=U400-167
+Added Pin To Net: NetName=VCORE Pin=U400-168
+Added Pin To Net: NetName=+3V3 Pin=U400-169
+Change Net Name : Old Net Name=NetC504_2 New Net Name=NetC404_2
+Change Net Name : Old Net Name=NetC514_2 New Net Name=NetC414_2
+Change Net Name : Old Net Name=NetC525_1 New Net Name=NetC425_1
+Change Net Name : Old Net Name=NetC603_1 New Net Name=NetC503_1
+Change Net Name : Old Net Name=NetC604_1 New Net Name=NetC504_1
+Change Net Name : Old Net Name=NetC604_2 New Net Name=NetC504_2
+Change Net Name : Old Net Name=NetC607_1 New Net Name=NetC507_1
+Change Net Name : Old Net Name=NetC607_2 New Net Name=NetC507_2
+Change Net Name : Old Net Name=NetC608_2 New Net Name=NetC508_2
+Change Net Name : Old Net Name=NetC609_2 New Net Name=NetC509_2
+Change Net Name : Old Net Name=NetC610_1 New Net Name=NetC510_1
+Change Net Name : Old Net Name=NetC611_2 New Net Name=NetC511_2
+Change Net Name : Old Net Name=NetC612_1 New Net Name=NetC512_1
+Change Net Name : Old Net Name=NetC613_1 New Net Name=NetC513_1
+Change Net Name : Old Net Name=NetC614_2 New Net Name=NetC514_2
+Change Net Name : Old Net Name=NetC615_1 New Net Name=NetC515_1
+Change Net Name : Old Net Name=NetC706_1 New Net Name=NetC606_1
+Change Net Name : Old Net Name=NetC706_2 New Net Name=NetC606_2
+Change Net Name : Old Net Name=NetD600_2 New Net Name=NetD500_2
+Change Net Name : Old Net Name=NetL601_1 New Net Name=NetL501_1
+Change Net Name : Old Net Name=NetL700_1 New Net Name=NetL600_1
+Change Net Name : Old Net Name=NetR602_1 New Net Name=NetR502_1
+Change Net Name : Old Net Name=NetR604_1 New Net Name=NetR504_1
+Change Net Name : Old Net Name=NetR700_1 New Net Name=NetR600_1
+Change Net Name : Old Net Name=NetR701_1 New Net Name=NetR601_1
+Change Net Name : Old Net Name=NetR704_1 New Net Name=NetR604_1
+Added Pin To Net: NetName=NetC306_2 Pin=C306-2
+Added Pin To Net: NetName=NetC306_2 Pin=U302-23
+Added Pin To Net: NetName=NetC306_2 Pin=Xtal300-1
+Added Net: Name=NetC306_2
+Added Pin To Net: NetName=NetC307_2 Pin=C307-2
+Added Pin To Net: NetName=NetC307_2 Pin=U302-24
+Added Pin To Net: NetName=NetC307_2 Pin=Xtal300-3
+Added Net: Name=NetC307_2
+Added Pin To Net: NetName=NetC424_2 Pin=C424-2
+Added Pin To Net: NetName=NetC424_2 Pin=U400-147
+Added Net: Name=NetC424_2
+Added Pin To Net: NetName=NetC431_2 Pin=C431-2
+Added Pin To Net: NetName=NetC431_2 Pin=L400-2
+Added Pin To Net: NetName=NetC431_2 Pin=U400-14
+Added Net: Name=NetC431_2
+Added Pin To Net: NetName=NetJ900_A5 Pin=J900-A5
+Added Pin To Net: NetName=NetJ900_A5 Pin=R806-1
+Added Net: Name=NetJ900_A5
+Added Pin To Net: NetName=NetJ900_B5 Pin=J900-B5
+Added Pin To Net: NetName=NetJ900_B5 Pin=R807-2
+Added Net: Name=NetJ900_B5
+Added Pin To Net: NetName=NetR400_2 Pin=R400-2
+Added Pin To Net: NetName=NetR400_2 Pin=U400-34
+Added Net: Name=NetR400_2
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Added Class: Name=U_MCU_Logic
+Added Member To Class: ClassName=U_MCU_Memory Member=Component U302 STM32H7R7I8T6
+Added Member To Class: ClassName=U_MCU_Power Member=Component U400 STM32H7R7I8T6

@@ -1,0 +1,30 @@
+Removed Member From Class: ClassName=U_MCU_Power Member=C303
+Removed Member From Class: ClassName=U_MCU_Power Member=C304
+Removed Member From Class: ClassName=Designator Member=C402
+Removed Member From Class: ClassName=Designator Member=C406
+Removed Member From Class: ClassName=Designator Member=C407
+Removed Member From Class: ClassName=Designator Member=C408
+Removed Member From Class: ClassName=Designator Member=C409
+Removed Member From Class: ClassName=Designator Member=C411
+Removed Member From Class: ClassName=Designator Member=C412
+Removed Member From Class: ClassName=Designator Member=R400
+Removed Member From Class: ClassName=Designator Member=R402
+Removed Member From Class: ClassName=U_MCU_Power Member=U300
+Change Component Footprint: Designator=J900 Old Footprint=FP-USB4085-GF-A-MFG New Footprint=FP-USB4085-GF-A-MFG
+Change Component Footprint: Designator=U302 Old Footprint=LQFP176 New Footprint=LQFP176
+Change Component Footprint: Designator=U400 Old Footprint=LQFP176 New Footprint=LQFP176
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Added Member To Class: ClassName=U_MCU_Power Member=Component C403 100n
+Added Member To Class: ClassName=U_MCU_Power Member=Component C404 100n
+Added Member To Class: ClassName=Designator Member=Component C502 22u
+Added Member To Class: ClassName=Designator Member=Component C506 1u
+Added Member To Class: ClassName=Designator Member=Component C507 330n
+Added Member To Class: ClassName=Designator Member=Component C508 330n
+Added Member To Class: ClassName=Designator Member=Component C509 220n
+Added Member To Class: ClassName=Designator Member=Component C511 100n
+Added Member To Class: ClassName=Designator Member=Component C512 22p
+Added Member To Class: ClassName=Designator Member=Component R500 820k
+Added Member To Class: ClassName=Designator Member=Component R502 324k
+Added Member To Class: ClassName=U_MCU_Power Member=Component U400 STM32H7R7I8T6
