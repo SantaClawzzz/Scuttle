@@ -1,0 +1,39 @@
+Change Component Footprint: Designator=R704 Old Footprint=Resistor_0603_M New Footprint=Resistor_0402_M
+Change Managed Component Library Link : Designator=R704 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=446EFB60-8533-4683-A657-06D169E853FF New ItemGUID=037944B5-420E-4DF1-AD35-C5DEC355E4F0 Old RevisionGUID=8B0B0277-EC54-4D40-B1AF-0D0ADAA5CED3 New RevisionGUID=A38B25A8-9B3B-43AB-9280-411280F73D84
+Change component parameters: Designator = "R704" ("R704"); Footprint = "Resistor_0603_M"; UniqueID = "\JPAXYNPV\WIDKNDQG" ("\JPAXYNPV\WIDKNDQG")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Any"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part number"; Value = "Resistor, 0402, 29.4k, 1%, 1/16W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "62mW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "29.4k"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R705(Resistor_0402_M)
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Any"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mount"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part number"; Value = "Resistor, 0402, 10k, 1%, 1/16W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "62mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=R705-1
+Added Pin To Net: NetName=NetR704_1 Pin=R705-2
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Added Member To Class: ClassName=U_MCU_Power Member=Component C529 220p
+Added Member To Class: ClassName=U_MCU_Power Member=Component C530 10u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C531 4.7u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C532 10u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C533 4.7u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C535 2.2u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C536 2.2u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C537 2.2u

@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=OUTR Pin=J901-1
+Removed Pin From Net: NetName=OUTL Pin=J901-2
+Added Pin To Net: NetName=OUTL Pin=J901-1
+Added Pin To Net: NetName=OUTR Pin=J901-2
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator

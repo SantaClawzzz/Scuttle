@@ -1,0 +1,59 @@
+Change Component Footprint: Designator=R801 Old Footprint=1R-Footprint-1 New Footprint=Resistor_0402_M
+Change Component Footprint: Designator=R803 Old Footprint=1R-Footprint-1 New Footprint=Resistor_0402_M
+Change Component Footprint: Designator=C809 Old Footprint=MLCC_0805_M New Footprint=MLCC_0603_M
+Change Component Footprint: Designator=C810 Old Footprint=MLCC_0805_M New Footprint=MLCC_0603_M
+Change Managed Component Library Link : Designator=C809 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=EC968B00-0E2C-4ED0-B7E9-2F9CC926D16D New ItemGUID=EAFD6176-5292-4DC3-9B2C-02F7AB35E3F0 Old RevisionGUID=1C2BF0A2-6850-4E30-9AA0-7A7BD52BB221 New RevisionGUID=83BD6159-EDD0-46F9-827D-7FC872AB7848
+Change Managed Component Library Link : Designator=C810 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=EC968B00-0E2C-4ED0-B7E9-2F9CC926D16D New ItemGUID=EAFD6176-5292-4DC3-9B2C-02F7AB35E3F0 Old RevisionGUID=1C2BF0A2-6850-4E30-9AA0-7A7BD52BB221 New RevisionGUID=83BD6159-EDD0-46F9-827D-7FC872AB7848
+Change Managed Component Library Link : Designator=R801 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=bc4a1a59-5163-4080-94a6-12e6e7349e33 New ItemGUID=C8242A9E-FA7A-4B52-8417-B11E6D3030F3 Old RevisionGUID=8777960d-1c9a-494e-9492-fe202ad4d281 New RevisionGUID=777AEF3D-B365-4787-A7F0-4744A5D7AD85
+Change Managed Component Library Link : Designator=R803 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=bc4a1a59-5163-4080-94a6-12e6e7349e33 New ItemGUID=C8242A9E-FA7A-4B52-8417-B11E6D3030F3 Old RevisionGUID=8777960d-1c9a-494e-9492-fe202ad4d281 New RevisionGUID=777AEF3D-B365-4787-A7F0-4744A5D7AD85
+Change component parameters: Designator = "C809" ("C809"); Footprint = "MLCC_0805_M"; UniqueID = "\YABHXSNL\LGJYQFSZ" ("\YABHXSNL\LGJYQFSZ")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = "Ceramic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dielectric"; Value = "C0G/NP0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Any"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part number"; Value = "MLCC, 0603, 2.2n, 5%, 50V, C0G/NP0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "5%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "2,2nF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C810" ("C810"); Footprint = "MLCC_0805_M"; UniqueID = "\YABHXSNL\XRHTZXTG" ("\YABHXSNL\XRHTZXTG")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = "Ceramic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dielectric"; Value = "C0G/NP0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Any"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part number"; Value = "MLCC, 0603, 2.2n, 5%, 50V, C0G/NP0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "5%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "2,2nF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R801" ("R801"); Footprint = "1R-Footprint-1"; UniqueID = "\YABHXSNL\JDKSXQUM" ("\YABHXSNL\JDKSXQUM")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Any"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part number"; Value = "Resistor, 0402, 470R, 1%, 1/16W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "62mW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R803" ("R803"); Footprint = "1R-Footprint-1"; UniqueID = "\YABHXSNL\WMSISSHJ" ("\YABHXSNL\WMSISSHJ")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Any"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part number"; Value = "Resistor, 0402, 470R, 1%, 1/16W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "62mW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = ""; VariantName = "[No Variations]"
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator

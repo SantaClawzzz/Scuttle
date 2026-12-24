@@ -1,0 +1,31 @@
+Removed Pin From Net: NetName=GND Pin=J901-2
+Removed Pin From Net: NetName=GND Pin=J901-4
+Removed Pin From Net: NetName=OUTL Pin=J903-1
+Removed Pin From Net: NetName=GND Pin=J903-2
+Removed Pin From Net: NetName=GND Pin=J903-3
+Removed Pin From Net: NetName=GND Pin=J903-4
+Change Component Footprint: Designator=J901 Old Footprint=NYS354 New Footprint=NC3FAAH
+Change Component Comment : Designator=J901 Old Comment=NYS354 New Comment=NC3FAAH
+Change Managed Component Library Link : Designator=J901 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=714773bf-85e1-4e61-b225-3222b4e813c5 New ItemGUID=54720be5-d682-4167-8c5a-f1f24d384fc9 Old RevisionGUID=6fc14c69-5237-4b1c-8903-e9e4522eff54 New RevisionGUID=532b69d5-dafd-40ac-96e4-3121671699ce
+Change component parameters: Designator = "J901" ("J901"); Footprint = "NYS354"; UniqueID = "\HUTVTINS\LIJVKGSL" ("\HUTVTINS\LIJVKGSL")
+Change component parameters (AddParameter): Name = "Export Control Classification Number (ECCN) Code"; Value = "EAR99"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Harmonized Tariff Schedule (HTS) Code"; Value = "8536.69.40.10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Introduction Date"; Value = "2018-05-09"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lifecycle Status"; Value = "Production"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Locking"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Neutrik"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "80°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-30°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "TH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Poles"; Value = "3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Ports"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part number"; Value = "NCF3FAAH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = "4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "Unaffected"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=OUTL Pin=J901-2
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator

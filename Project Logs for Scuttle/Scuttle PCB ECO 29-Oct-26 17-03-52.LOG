@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=TSC_IRQ Pin=U200-76
+Removed Pin From Net: NetName=TSC_BUSY Pin=U200-78
+Added Pin To Net: NetName=TSC_BUSY Pin=U200-76
+Added Pin To Net: NetName=TSC_IRQ Pin=U200-78
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator

@@ -1,0 +1,9 @@
+Added Pin To Net: NetName=USART7_RST Pin=U200-57
+Added Net: Name=USART7_RST
+Added Pin To Net: NetName=USART7_RX Pin=U200-18
+Added Net: Name=USART7_RX
+Added Pin To Net: NetName=USART7_TX Pin=U200-55
+Added Net: Name=USART7_TX
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator

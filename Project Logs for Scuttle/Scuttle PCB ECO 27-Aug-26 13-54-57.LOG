@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=FMC_D7 Pin=U300-36
+Removed Pin From Net: NetName=FMC_D6 Pin=U300-37
+Removed Pin From Net: NetName=FMC_D5 Pin=U300-38
+Added Pin To Net: NetName=FMC_D5 Pin=U300-102
+Added Pin To Net: NetName=FMC_D6 Pin=U300-106
+Added Pin To Net: NetName=FMC_D7 Pin=U300-108

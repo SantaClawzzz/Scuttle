@@ -1,0 +1,15 @@
+Add component: Footprint Not Found RESC1608N (0603).
+Added Pin To Net: NetName=GND Pin=C618-1
+Add Pin To Net: Unknown Pin: Pin R705-1
+Add Pin To Net: Unknown Pin: Pin R705-2
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Added Member To Class: ClassName=U_MCU_Power Member=Component C529 220p
+Added Member To Class: ClassName=U_MCU_Power Member=Component C530 10u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C531 4.7u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C532 10u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C533 4.7u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C535 2.2u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C536 2.2u
+Added Member To Class: ClassName=U_MCU_Power Member=Component C537 2.2u
